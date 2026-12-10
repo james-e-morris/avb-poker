@@ -11,6 +11,9 @@ on:
       - src/favicon.svg
       - src/js/ably-config.js
       - .github/workflows/planning-poker-pages.yml
+      - package.json
+      - package-lock.json
+      - config/**
   workflow_dispatch:
 
 permissions:

@@ -1,5 +1,6 @@
 module.exports = {
   testEnvironment: 'jsdom',
+  watchman: false,
   rootDir: '..',
   collectCoverageFrom: ['src/js/app-exports.js', '!**/node_modules/**'],
   coverageThreshold: {

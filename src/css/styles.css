@@ -2370,25 +2370,31 @@ body.timer-reverse-ripple-active::before {
   gap: 10px;
 }
 
+.fab-row {
+  position: relative;
+  height: 0;
+  flex-shrink: 0;
+}
+
 .history-fab {
-  position: fixed;
-  top: 66px;
+  position: absolute;
+  top: 10px;
   left: 12px;
   z-index: var(--z-history-fab);
   box-shadow: var(--shadow);
 }
 
 .examples-fab {
-  position: fixed;
-  top: 66px;
+  position: absolute;
+  top: 10px;
   right: 12px;
   z-index: var(--z-examples-fab);
   box-shadow: var(--shadow);
 }
 
 .jira-prompt-fab {
-  position: fixed;
-  top: 102px;
+  position: absolute;
+  top: 46px;
   right: 12px;
   z-index: var(--z-jira-prompt-fab);
   box-shadow: var(--shadow);
@@ -2786,18 +2792,24 @@ body.timer-reverse-ripple-active::before {
 }
 
 @media (max-width: 768px) {
+  /* Side room so player cards never sit under the floating buttons */
+  .participants-section {
+    padding-left: 80px;
+    padding-right: 80px;
+  }
+
   .history-fab {
-    top: 60px;
+    top: 4px;
     left: 8px;
   }
 
   .examples-fab {
-    top: 60px;
+    top: 4px;
     right: 8px;
   }
 
   .jira-prompt-fab {
-    top: 100px;
+    top: 44px;
     right: 8px;
   }
 

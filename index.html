@@ -249,32 +249,35 @@
         </div>
       </header>
 
-      <button
-        id="btn-toggle-history-float"
-        class="btn btn-ghost btn-sm history-fab"
-        aria-expanded="false"
-        aria-controls="history-sidebar"
-      >
-        History
-      </button>
+      <!-- Zero-height row under the header: keeps the floating buttons clear of it at any header height -->
+      <div class="fab-row">
+        <button
+          id="btn-toggle-history-float"
+          class="btn btn-ghost btn-sm history-fab"
+          aria-expanded="false"
+          aria-controls="history-sidebar"
+        >
+          History
+        </button>
 
-      <button
-        id="btn-toggle-examples-float"
-        class="btn btn-ghost btn-sm examples-fab"
-        aria-expanded="false"
-        aria-controls="examples-sidebar"
-      >
-        Examples
-      </button>
+        <button
+          id="btn-toggle-examples-float"
+          class="btn btn-ghost btn-sm examples-fab"
+          aria-expanded="false"
+          aria-controls="examples-sidebar"
+        >
+          Examples
+        </button>
 
-      <button
-        id="btn-toggle-jira-prompt-float"
-        class="btn btn-ghost btn-sm jira-prompt-fab"
-        aria-expanded="false"
-        aria-controls="jira-prompt-sidebar"
-      >
-        AI Prompt
-      </button>
+        <button
+          id="btn-toggle-jira-prompt-float"
+          class="btn btn-ghost btn-sm jira-prompt-fab"
+          aria-expanded="false"
+          aria-controls="jira-prompt-sidebar"
+        >
+          AI Prompt
+        </button>
+      </div>
 
       <aside id="history-sidebar" class="history-sidebar is-collapsed" aria-labelledby="session-history-heading">
         <div class="history-sidebar-head">
